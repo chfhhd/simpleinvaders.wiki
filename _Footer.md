@@ -1,1 +1,1 @@
-The tutorial is licensed under the GNU Free Documentation License.
+This tutorial is licensed under the GNU Free Documentation License.
