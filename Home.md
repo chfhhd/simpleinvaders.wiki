@@ -1,1 +1,3 @@
-Welcome to the simpleinvaders wiki!
+Here you will find a comprehensive tutorial (in German), respectively a detailed description of the simpleinvader project code.
+
+The tutorial leaves room for your own ideas and programming style. Please note that this is not a complete game - the tutorial project can be extended according to your own interests... For example, there is no treatment yet for the cases when all the enemies are destroyed or one's own lives are used up.
