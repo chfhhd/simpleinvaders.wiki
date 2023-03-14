@@ -2,6 +2,8 @@ Es soll ein Kampfverband gegnerischer Raumschiffe angelegt werden. Nutze hierzu 
 
 Der Kampfverband soll entsprechend wie folgt aussehen:
 
+![space-invaders](https://user-images.githubusercontent.com/19432004/225006750-d10cdd97-f80b-4f9c-9a17-d0fefe4f5e51.png)
+
 Als Pseudocode sieht das Ganze dann in etwa so aus:
 
 ```C
